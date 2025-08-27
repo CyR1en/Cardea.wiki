@@ -1,0 +1,2 @@
+- [**Getting Started**](https://github.com/CyR1en/Cardea/wiki/Getting-Started)
+- [**Commands**](https://github.com/CyR1en/Cardea/wiki/Commands)
