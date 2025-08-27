@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> For now, Cardea is only recommended on online servers only.
+
 ## Installation
 - Download latest release
 - Place the artifact in `/plugins` folder
